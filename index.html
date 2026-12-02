@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <!-- [HTML-01] Sayfa dili, mobil ekran ayarı ve tarayıcı sekmesi bilgileri -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c8102e">
+  <meta name="description" content="AutoLocker — uçak bakım parçalarının teknik ekiplere ulaştırılması için akıllı dolap konsepti.">
+  <title>AutoLocker — Bakım ekibine doğru parça</title>
+  <!-- [HTML-02] Yazı tipleri ile site ve JavaScript/CSS dosyaları bağlanıyor -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- [HTML-03] Üst menü: logo, bölüm bağlantıları ve iletişim butonu -->
+  <header class="site-header">
+    <!-- AutoLocker logosu ve ana sayfaya dönüş bağlantısı -->
+    <a class="brand" href="#anasayfa" aria-label="AutoLocker ana sayfa">
+      <span class="brand-mark" aria-hidden="true">
+        <!-- Logo görseli stil dosyasında daire biçiminde biçimlendirilir -->
+        <img src="logo.png" alt="">
+      </span>
+      <span class="brand-name">AUTO<span>LOCKER</span></span>
+    </a>
+    <!-- Mobil görünümde menüyü açıp kapatan düğme -->
+    <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+    <!-- Masaüstü menüsü ve sayfa içi bölüm bağlantıları -->
+    <nav class="main-nav" id="main-nav" aria-label="Ana menü">
+      <a href="#hakkimizda">Proje</a>
+      <a href="#ozellikler">Öne çıkanlar</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#video">Video</a>
+    </nav>
+    <!-- İletişim bölümüne doğrudan yönlendiren üst buton -->
+    <a class="header-cta" href="#iletisim">Bize ulaşın <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <!-- [HTML-04] Ana giriş bölümü: proje adı, kısa açıklama ve açılış görseli -->
+    <section class="hero" id="anasayfa">
+      <!-- Arka plan renk katmanları; bölümün görsel derinliği için kullanılır -->
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-shade"></div>
+      <!-- Sağ taraftaki akıllı dolap, uçak ve havacılık illüstrasyonu -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-plane plane-one">
+          <!-- SVG ile oluşturulan uçak sembolü -->
+          <svg viewBox="0 0 48 48" fill="none"><path d="m6 27 15-4-3-13 3-2 8 13 10-3 3 2-11 7-1 11-3 1-3-10-12 3z" fill="currentColor"/></svg>
+        </div>
+        <!-- Dolap görselinin etrafındaki dekoratif çemberler -->
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <!-- Ana girişte gösterilen AutoLocker kiosk ve dolap çizimi -->
+        <div class="hero-kiosk">
+          <div class="kiosk-brand"><span class="kiosk-brand-mark">A</span><span>AUTOLOCKER</span></div>
+          <div class="kiosk-screen">
+            <span class="screen-greeting">TEKNİK PERSONEL</span>
+            <span class="screen-title">Komponentin<br>hazır.</span>
+            <span class="screen-action">TESLİM AL <b>→</b></span>
+          </div>
+          <!-- Kiosk üzerinde bulunan görsel tuş takımı -->
+          <div class="kiosk-keypad"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+          <div class="kiosk-slot"><span></span><i></i></div>
+          <!-- Görsel dolap bölmeleri -->
+          <div class="kiosk-lockers"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="kiosk-base"></div>
+        </div>
+        <!-- Havacılık kurum kimliği olarak kullanılan küçük amblem -->
+        <div class="hero-airline-lockup">
+          <span class="airline-symbol"><svg viewBox="0 0 48 48" fill="none"><path d="m7 28 16-5-3-13 3-2 8 13 10-3 3 2-11 7-1 11-3 1-3-10-12 3z" fill="currentColor"/></svg></span>
+          <span>TURKISH AIRLINES<small>TEKNİK OPERASYON KONSEPTİ</small></span>
+        </div>
+        <span class="hero-visual-caption">AKILLI PARÇA DOLABI · UÇAK BAKIMI</span>
+      </div>
+      <!-- Sol taraftaki proje metni ve butonlar -->
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> UÇAK BAKIMI İÇİN AKILLI PARÇA DOLABI</p>
+        <h1>Doğru komponent.<br><span>Doğru ekipte.</span></h1>
+        <p class="hero-copy">AutoLocker, uçak bakımında kullanılan komponentlerin ilgili teknik personel tarafından birimlere göre teslim alınmasını kolaylaştırmayı hedefleyen bir akıllı dolap konsepti.</p>
+        <div class="hero-actions">
+          <!-- Proje hakkındaki bölüme kaydırır -->
+          <a class="button button-primary" href="#hakkimizda">Projeyi keşfet <span aria-hidden="true">↗</span></a>
+          <!-- Tanıtım videosunun bulunduğu bölüme kaydırır -->
+          <a class="text-link" href="#video"><span class="play-icon" aria-hidden="true">▶</span> Tanıtım videosu</a>
+        </div>
+      </div>
+      <!-- Ana bölümün altındaki küçük kategori ve aşağı kaydırma bağlantısı -->
+      <div class="hero-bottom">
+        <span>TEKNİK PERSONEL · BAKIM KOMPONENTLERİ · AKILLI TESLİM</span>
+        <a href="#hakkimizda" aria-label="Aşağı kaydır">↓</a>
+      </div>
+    </section>
+
+    <!-- [HTML-05] Proje tanıtımı ve altı temel yaklaşım kartı -->
+    <section class="intro section-wrap" id="hakkimizda">
+      <!-- Bölüm sırasını ve adını gösteren üst bilgi -->
+      <div class="section-kicker"><span>01</span><span class="kicker-rule"></span> AUTOLOCKER HAKKINDA</div>
+      <div class="intro-grid">
+        <h2>Doğru komponent,<br>doğru <em>ekipte.</em></h2>
+        <div class="intro-text">
+          <p>Uçak bakımında ihtiyaç duyulan komponentin doğru teknik personele zamanında ulaşması önemli. AutoLocker; bakım komponentlerinin dolaplara bırakılması ve ilgili ekipler tarafından teslim alınması fikri üzerine geliştirdiğimiz bir konsept.</p>
+          <p>Odağımız; komponent teslimini kolaylaştıran bir kiosk, farklı ihtiyaçlara uyum sağlayan dolaplar ve teknik ekiplerin iş akışına uygun yalın bir deneyim.</p>
+          <!-- Kullanıcıyı özellikler bölümüne yönlendiren bağlantı -->
+          <a class="underline-link" href="#ozellikler">Yaklaşımımızı keşfet <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <!-- Altı yaklaşımın kayan kartlar hâlinde gösterildiği alan -->
+      <div class="principles-carousel" id="principles-carousel" role="region" aria-label="AutoLocker yaklaşım ilkeleri">
+        <span class="principles-progress" aria-hidden="true"></span>
+        <div class="principles">
+          <!-- Her article projenin bağımsız bir temel ilkesini temsil eder -->
+          <article class="principle">
+            <span class="principle-number">01</span>
+            <div class="principle-icon" aria-hidden="true">⌁</div>
+            <h3>Parça erişimi</h3>
+            <p>İhtiyaç duyulan bakım parçasına kolay erişim fikri.</p>
+          </article>
+          <article class="principle">
+            <span class="principle-number">02</span>
+            <div class="principle-icon principle-icon-spark" aria-hidden="true">✳</div>
+            <h3>Kolay teslim</h3>
+            <p>Parçaların ilgili teknik ekipçe teslim alınmasını destekleyen akış.</p>
+          </article>
+          <article class="principle">
+            <span class="principle-number">03</span>
+            <div class="principle-icon" aria-hidden="true">↗</div>
+            <h3>Ekipler arası akış</h3>
+            <p>Bakım birimleri arasındaki parça dağıtımını kolaylaştırma hedefi.</p>
+          </article>
+          <article class="principle">
+            <span class="principle-number">04</span>
+            <div class="principle-icon principle-icon-spark" aria-hidden="true">◇</div>
+            <h3>Yetkili teslim</h3>
+            <p>Komponentlerin ilgili teknik personele ulaştırılmasını destekleyen yaklaşım.</p>
+          </article>
+          <article class="principle">
+            <span class="principle-number">05</span>
+            <div class="principle-icon" aria-hidden="true">◷</div>
+            <h3>Durum takibi</h3>
+            <p>Hazırlık ve teslim sürecini görünür kılma fikri.</p>
+          </article>
+          <article class="principle">
+            <span class="principle-number">06</span>
+            <div class="principle-icon" aria-hidden="true">▦</div>
+            <h3>Düzenli stok</h3>
+            <p>Parçaların dolaplarda düzenli biçimde sınıflandırılmasına yardımcı olur.</p>
+          </article>
+        </div>
+      </div>
+      <!-- Kartların ileri, geri ve durdurma kontrolleri -->
+      <div class="principles-controls" aria-label="İlke kartı kontrolleri">
+        <span class="principles-hint">Okumak için akışı duraklat</span>
+        <button class="gallery-control principles-prev" type="button" aria-label="Önceki ilke">←</button>
+        <button class="gallery-control principles-next" type="button" aria-label="Sonraki ilke">→</button>
+        <button class="gallery-control principles-toggle" type="button" aria-label="Kart akışını durdur" aria-pressed="false">Ⅱ</button>
+      </div>
+    </section>
+
+    <!-- [HTML-06] Özellikler bölümü: kiosk görseli ve üç temel kullanım amacı -->
+    <section class="feature-section" id="ozellikler">
+      <!-- Sol tarafta AutoLocker kioskunu gösteren görsel alan -->
+      <div class="feature-photo" role="img" aria-label="AutoLocker bakım parçası teslim kiosk konsepti">
+        <div class="feature-kiosk">
+          <span class="feature-kiosk-title"><b>A</b> AUTOLOCKER</span>
+          <div class="feature-kiosk-screen"><span>TEKNİK PERSONEL</span><b>Komponentiniz<br>hazır.</b><i>TESLİM AL　→</i></div>
+          <div class="feature-kiosk-lockers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="feature-kiosk-base"></span>
+        </div>
+        <svg class="feature-plane" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m6 27 15-4-3-13 3-2 8 13 10-3 3 2-11 7-1 11-3 1-3-10-12 3z" fill="currentColor"/></svg>
+        <span class="feature-cloud cloud-one"></span><span class="feature-cloud cloud-two"></span>
+      </div>
+      <!-- Sağ tarafta projenin üç temel kullanım özelliği -->
+      <div class="feature-content">
+        <div class="section-kicker section-kicker-light"><span>02</span><span class="kicker-rule"></span> PROJENİN ODAĞI</div>
+        <h2>Bakım ekibine<br>akıllı teslim <em>akışı.</em></h2>
+        <p class="feature-lead">AutoLocker, bakım komponentlerinin dolaplara bırakılması ve ilgili teknik personelce teslim alınması için tasarlanan bir konsept.</p>
+        <div class="feature-list">
+          <!-- Her satır bir özellik başlığı ve açıklamasını gruplar -->
+          <article>
+            <span class="feature-icon" aria-hidden="true">◈</span>
+            <div><h3>Bakım komponentlerine erişim</h3><p>İhtiyaç duyulan komponentlerin ilgili dolapta hazır bulunması fikri.</p></div>
+            <span class="feature-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article>
+            <span class="feature-icon" aria-hidden="true">⌘</span>
+            <div><h3>Teknik personele teslim</h3><p>Komponentlerin doğru ekip ve birimlere ulaşmasını destekleyen yaklaşım.</p></div>
+            <span class="feature-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article>
+            <span class="feature-icon" aria-hidden="true">⟡</span>
+            <div><h3>İş akışına uygun kiosk</h3><p>Parça teslimini kolaylaştırmak için tasarlanan sade terminal.</p></div>
+            <span class="feature-arrow" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- [HTML-07] Konsept görselleri; JavaScript ile kayan galeri oluşturulur -->
+    <section class="gallery section-wrap" id="galeri">
+      <div class="section-kicker"><span>03</span><span class="kicker-rule"></span> İLHAM PANOSU</div>
+      <div class="gallery-heading">
+        <h2>Biraz <em>yakından</em><br>bakın.</h2>
+        <p>Uçak bakımı, teknik ekipler ve akıllı komponent<br>dolaplarından ilham alan konsept görseller.</p>
+      </div>
+      <div class="gallery-carousel">
+        <div class="gallery-slider" id="gallery-slider" role="region" aria-label="Konsept görselleri" tabindex="0">
+          <div class="gallery-track">
+            <div class="gallery-grid">
+              <!-- Bakım operasyonlarını anlatan ilk konsept görseli -->
+              <figure class="gallery-card gallery-card-tall">
+                <div class="gallery-art gallery-terminal" role="img" aria-label="Uçak bakım hangarı ve uçak illüstrasyonu"><span class="terminal-window"></span><span class="terminal-plane">✈</span><span class="terminal-gate">BAKIM　→</span></div>
+                <figcaption><span>01 / BAKIM</span><span>Teknik operasyon akışı</span></figcaption>
+              </figure>
+              <!-- Akıllı dolap kioskunu gösteren ikinci kart -->
+              <figure class="gallery-card gallery-card-short">
+                <div class="gallery-art gallery-kiosk" role="img" aria-label="Akıllı dolap kiosk çizimi"><span class="mini-kiosk"><i></i><b>A</b><em></em><em></em><em></em></span><span class="terminal-plane mini-plane">✈</span></div>
+                <figcaption><span>02 / KOMPONENT</span><span>Birim bazlı teslim</span></figcaption>
+              </figure>
+              <!-- Havacılık kimliği ve uçak simgesini içeren üçüncü kart -->
+              <figure class="gallery-card gallery-card-short">
+                <div class="gallery-art gallery-airline" role="img" aria-label="Teknik operasyon konsept rozeti ve uçak illüstrasyonu"><span class="airline-gallery-lockup"><b>✈</b><strong>TURKISH AIRLINES</strong><small>TEKNİK OPERASYON KONSEPTİ</small></span><span class="sky-plane">✈</span></div>
+                <figcaption><span>03 / HAVACILIK</span><span>Bakım ekibine destek</span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <!-- Galerinin hareketini kontrol eden butonlar -->
+        <div class="gallery-controls" aria-label="Galeri kontrolleri">
+          <button class="gallery-control gallery-prev" type="button" aria-label="Önceki görsel">←</button>
+          <button class="gallery-control gallery-next" type="button" aria-label="Sonraki görsel">→</button>
+          <button class="gallery-control gallery-toggle" type="button" aria-label="Galeriyi durdur" aria-pressed="false">Ⅱ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- [HTML-08] Video bölümü: poster görseli ve WebM tanıtım dosyası -->
+    <section class="video-section" id="video">
+      <!-- Video bölümünün arka plan illüstrasyonu ve renk katmanı -->
+      <div class="video-backdrop" role="img" aria-label="Gökyüzünde süzülen uçak illüstrasyonu"><span class="video-plane">✈</span><span class="video-route"></span></div>
+      <div class="video-overlay"></div>
+      <div class="video-content">
+        <!-- Video bölümünün açıklama metni -->
+        <div class="video-copy">
+          <div class="section-kicker section-kicker-light"><span>04</span><span class="kicker-rule"></span> PROJEDEN KARELER</div>
+          <h2>Bakım akışı<br><em>tek bakışta.</em></h2>
+          <p>Teknik personele komponent teslim sürecini anlatan tanıtım videosu yakında burada.</p>
+          <span class="video-button-text">YAKINDA<br><small>TEKNİK OPERASYON VİDEOSU</small></span>
+        </div>
+        <!-- Tarayıcıda doğrudan oynatılabilen tanıtım videosu -->
+        <div class="video-player-wrap">
+          <span class="video-label">ŞİMDİLİK UÇAK KLİBİ · 40 SN</span>
+          <video class="video-player" controls playsinline preload="metadata" poster="aircraft-flight-poster.jpg" aria-label="Uçakların kalkış ve uçuşunu gösteren kısa animasyon">
+            <!-- WebM dosyası video kaynağı olarak yüklenir -->
+            <source src="aircraft-flight.webm" type="video/webm">
+            Tarayıcınız video oynatmayı desteklemiyor.
+          </video>
+        </div>
+      </div>
+      <span class="video-caption">AUTOLOCKER / PROJE GÜNLÜĞÜ</span>
+    </section>
+
+    <!-- [HTML-09] İletişim bölümü: kullanıcı bilgileri ve mesaj alanı -->
+    <section class="contact section-wrap" id="iletisim">
+      <div class="section-kicker"><span>05</span><span class="kicker-rule"></span> İLETİŞİM</div>
+      <div class="contact-grid">
+        <div>
+          <h2>Bir fikriniz mi<br><em>var?</em></h2>
+          <p>AutoLocker hakkında istek, öneri ve fikirlerinizi aşağıdaki formu kullanarak bizimle paylaşabilirsiniz.</p>
+        </div>
+        <!-- required alanları boş gönderimi engelleyen iletişim formu -->
+        <form class="idea-form" id="idea-form" aria-label="İstek, talep ve iletişim formu">
+          <!-- Ad alanı: tarayıcı kişisel ad bilgisini hatırlayabilir -->
+          <div class="idea-field">
+            <label for="idea-name">Adınız Soyadınız</label>
+            <input id="idea-name" name="name" type="text" autocomplete="name" placeholder="Adınız Soyadınız" required>
+          </div>
+          <!-- E-posta alanı: type="email" biçim doğrulaması sağlar -->
+          <div class="idea-field">
+            <label for="idea-email">E-Posta Adresiniz</label>
+            <input id="idea-email" name="email" type="email" autocomplete="email" placeholder="E-Posta Adresiniz" required>
+          </div>
+          <!-- Mesaj alanı: kullanıcı uzun öneri veya talep metni yazabilir -->
+          <div class="idea-field">
+            <label for="idea-message">Mesajınız</label>
+            <textarea id="idea-message" name="message" rows="4" placeholder="Mesajınızı yazın" required></textarea>
+          </div>
+          <!-- FormSubmit'a veri gönderen submit düğmesi -->
+          <button class="button button-primary" type="submit">Gönder <span aria-hidden="true">↗</span></button>
+          <p class="idea-form-note">Mesajınız e-posta uygulamanız açılmadan bize iletilir. Adınız, e-posta adresiniz ve mesajınız FormSubmit üzerinden gönderilir.</p>
+          <!-- JavaScript gönderim sonucu burada kullanıcıya gösterir -->
+          <p class="idea-form-status" id="idea-form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- [HTML-10] Mesaj başarıyla gönderildiğinde açılan pencere -->
+  <dialog class="idea-success-dialog" id="idea-success-dialog" aria-labelledby="idea-success-title">
+    <div class="idea-success-card">
+      <!-- Pencereyi kapatmak için kullanılan çarpı ve Tamam butonları -->
+      <button class="idea-success-dismiss" type="button" aria-label="Pencereyi kapat" data-close-success-dialog>×</button>
+      <span class="idea-success-icon" aria-hidden="true">
+        <!-- Başarı işaretini oluşturan basit SVG çizim -->
+        <svg viewBox="0 0 48 48" fill="none"><path d="m13 24 7 7 15-15" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <p class="idea-success-eyebrow">AUTOLOCKER · İLETİŞİM</p>
+      <h2 id="idea-success-title">Mesajınız başarıyla gönderilmiştir.</h2>
+      <p class="idea-success-copy">Bizimle paylaştığınız için teşekkür ederiz.</p>
+      <button class="button button-primary idea-success-confirm" type="button" data-close-success-dialog>Tamam</button>
+    </div>
+  </dialog>
+
+  <!-- [HTML-11] Alt bilgi: marka, proje sorumluları, yıl ve sayfa başına dönüş -->
+  <footer class="site-footer">
+    <div class="footer-about">
+      <!-- Alt logo: kullanıcıyı ana giriş bölümüne döndürür -->
+      <a class="brand footer-brand" href="#anasayfa">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="logo.png" alt="">
+        </span>
+        <span class="brand-name">AUTO<span>LOCKER</span></span>
+      </a>
+      <span class="footer-note">Doğru komponent. Doğru ekip. Kesintisiz bakım.</span>
+      <!-- Proje sorumlularını ve yapım yılını gösteren bilgi alanı -->
+      <div class="site-credit">
+        <span class="site-credit-title">PROJE HAKKINDA</span>
+        <span>Proje sorumlusu ve konu uzmanı: <strong>Ozan Alp</strong></span>
+        <span>Web sitesi tasarımı ve yönetimi: <strong>Muhammed Can İlhan</strong> (Stajyer)</span>
+        <span>Yapım yılı: 2026</span>
+      </div>
+    </div>
+    <span class="footer-thanks">Yazılım Geliştirme Ofisi ve Şefliğine özel teşekkürlerimizi sunarız.</span>
+    <!-- JS-02 tarafından içindeki span'a yıl yazılır -->
+    <span class="copyright">© <span id="year"></span> AutoLocker. Tüm hakları saklıdır.</span>
+    <a class="back-to-top" href="#anasayfa" aria-label="Sayfanın başına dön">↑</a>
+  </footer>
+</body>
+</html>
